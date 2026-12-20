@@ -33,13 +33,13 @@ const services = [
     id: "car-cleaning",
     name: "Morning Car Cleaning",
     description:
-      "Basic morning exterior car cleaning at your doorstep using clean cloths, designed to fit smoothly into your daily routine.",
+      "Reliable morning exterior car cleaning at your doorstep using clean cloths, designed to fit smoothly into your daily routine.",
     category: "Vehicle Care",
     status: "active",
     highlights: [
-      "Basic exterior car cleaning using cleaning cloths",
-      "Convenient doorstep service at your home",
-      "Regular morning cleaning routine",
+      "Scratch-free exterior car wipe-down",
+      "Cleaned right at your doorstep",
+      "Ready before you head out",
     ],
     image: "assets/images/service-car-cleaning.webp",
     imageAlt:
