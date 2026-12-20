@@ -1,0 +1,66 @@
+/**
+ * HelperBoy — Single Source of Truth for Business, Services & Locations
+ *
+ * Manage all business details, active/inactive services, and per-service
+ * location availability ONLY in this file.
+ *
+ * Independent Location Rules:
+ * - Each service owns its own `locations` array.
+ * - Adding a location to one service NEVER affects any other service.
+ * - Only services with `status: "active"` are rendered on the website.
+ * - Only locations with `status: "available"` are displayed as bookable.
+ */
+
+"use strict";
+
+const businessConfig = {
+  name: "HelperBoy",
+  tagline: "Everyday Help, Made Easy.",
+  email: "care.helperboy@gmail.com",
+  phone: "+919034019503",
+  whatsapp: "919034019503",
+  city: "Hisar",
+  state: "Haryana",
+  country: "India",
+  countryCode: "IN",
+  websiteUrl: "https://helperboy.in/",
+  defaultWhatsAppMessage:
+    "Hello HelperBoy, I would like to know more about your everyday services in Hisar.",
+};
+
+const services = [
+  {
+    id: "car-cleaning",
+    name: "Morning Car Cleaning",
+    description:
+      "Basic morning exterior car cleaning at your doorstep using clean cloths, designed to fit smoothly into your daily routine.",
+    category: "Vehicle Care",
+    status: "active",
+    highlights: [
+      "Basic exterior car cleaning using cleaning cloths",
+      "Convenient doorstep service at your home",
+      "Regular morning cleaning routine",
+    ],
+    image: "assets/images/service-car-cleaning.webp",
+    imageAlt:
+      "HelperBoy team member wiping the exterior of a parked car with a clean cloth during morning doorstep car cleaning in Sector 14, Hisar",
+    locations: [
+      { name: "Sector 14", city: "Hisar", status: "available" },
+    ],
+  },
+  {
+    id: "cloth-ironing",
+    name: "Cloth Ironing",
+    description: "Convenient doorstep cloth ironing service for everyday wear.",
+    category: "Home Services",
+    status: "inactive",
+    highlights: [
+      "Doorstep pickup and delivery",
+      "Careful pressing for daily garments",
+      "Reliable turnaround times",
+    ],
+    locations: [
+      { name: "Sector 14", city: "Hisar", status: "available" },
+    ],
+  },
+];

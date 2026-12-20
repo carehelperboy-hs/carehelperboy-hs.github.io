@@ -1,1 +1,808 @@
-Coming Soon .....!!!!!
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-bs-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HelperBoy | Everyday Services in Hisar</title>
+    <meta
+      name="description"
+      content="HelperBoy brings everyday convenience to Hisar. Explore doorstep morning car cleaning services currently available in Sector 14."
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#0B1F3A" />
+
+    <!-- Canonical URL placeholder (update with final production domain) -->
+    <link rel="canonical" href="https://helperboy.in/" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+
+    <!-- Open Graph Metadata -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="HelperBoy" />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:url" content="https://helperboy.in/" />
+    <meta property="og:title" content="HelperBoy | Everyday Services in Hisar" />
+    <meta
+      property="og:description"
+      content="HelperBoy brings everyday convenience to Hisar. Explore doorstep morning car cleaning services currently available in Sector 14."
+    />
+    <meta
+      property="og:image"
+      content="https://helperboy.in/assets/images/hero-everyday-help.webp"
+    />
+    <meta
+      property="og:image:alt"
+      content="Sunlit residential neighborhood home entrance representing HelperBoy everyday doorstep services in Hisar"
+    />
+
+    <!-- Twitter Card Metadata -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="HelperBoy | Everyday Services in Hisar" />
+    <meta
+      name="twitter:description"
+      content="HelperBoy brings everyday convenience to Hisar. Explore doorstep morning car cleaning services currently available in Sector 14."
+    />
+    <meta
+      name="twitter:image"
+      content="https://helperboy.in/assets/images/hero-everyday-help.webp"
+    />
+
+    <!-- Prevent theme flash before stylesheet paints -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("helperboy-theme");
+          var theme =
+            saved === "dark" || saved === "light"
+              ? saved
+              : window.matchMedia &&
+                  window.matchMedia("(prefers-color-scheme: dark)").matches
+                ? "dark"
+                : "light";
+          document.documentElement.setAttribute("data-theme", theme);
+          document.documentElement.setAttribute("data-bs-theme", theme);
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap 5.3 CSS & Bootstrap Icons CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- LocalBusiness Structured Data (JSON-LD) — populated dynamically from js/config.js -->
+    <script id="localBusinessJsonLd" type="application/ld+json"></script>
+  </head>
+
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- ====================================================================
+         A. Navbar
+         ==================================================================== -->
+    <header class="sticky-top">
+      <nav
+        id="mainNavbar"
+        class="navbar navbar-expand-lg hb-navbar"
+        aria-label="Primary navigation"
+      >
+        <div class="container">
+          <a class="brand-lockup" href="#home" aria-label="HelperBoy Home">
+            <svg
+              class="brand-mark"
+              viewBox="0 0 64 64"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+            >
+              <defs>
+                <linearGradient
+                  id="navLogoGrad"
+                  x1="6"
+                  y1="6"
+                  x2="58"
+                  y2="58"
+                  gradientUnits="userSpaceOnUse"
+                >
+                  <stop offset="0%" stop-color="#0B1F3A" />
+                  <stop offset="100%" stop-color="#2563EB" />
+                </linearGradient>
+              </defs>
+              <rect x="0" y="0" width="64" height="64" rx="16" fill="url(#navLogoGrad)" />
+              <path
+                d="M19 19V45M19 32H35M35 19V45"
+                stroke="#FFFFFF"
+                stroke-width="5.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <circle cx="46" cy="22" r="4.5" fill="#60A5FA" />
+            </svg>
+            <span class="brand-wordmark">Helper<span>Boy</span></span>
+          </a>
+
+          <div class="d-flex align-items-center gap-2 d-lg-none">
+            <button
+              type="button"
+              class="theme-toggle-btn"
+              data-theme-toggle
+              aria-label="Switch to dark theme"
+              aria-pressed="false"
+              title="Switch to dark theme"
+            >
+              <i class="bi bi-moon-stars-fill" data-theme-icon aria-hidden="true"></i>
+            </button>
+            <button
+              class="navbar-toggler"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#navbarNav"
+              aria-controls="navbarNav"
+              aria-expanded="false"
+              aria-label="Toggle navigation menu"
+            >
+              <i class="bi bi-list fs-4" aria-hidden="true"></i>
+            </button>
+          </div>
+
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav mx-lg-auto align-items-lg-center gap-lg-1">
+              <li class="nav-item">
+                <a class="nav-link active" href="#home" aria-current="page">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#services">Our Services</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#service-areas">Service Areas</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#about">About Us</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#contact">Contact</a>
+              </li>
+            </ul>
+
+            <div class="d-flex align-items-center gap-2">
+              <button
+                type="button"
+                id="themeToggleBtn"
+                class="theme-toggle-btn d-none d-lg-inline-flex"
+                data-theme-toggle
+                aria-label="Switch to dark theme"
+                aria-pressed="false"
+                title="Switch to dark theme"
+              >
+                <i id="themeToggleIcon" class="bi bi-moon-stars-fill" data-theme-icon aria-hidden="true"></i>
+              </button>
+              <a
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-hb-whatsapp w-100 w-lg-auto"
+                data-whatsapp-link
+              >
+                <i class="bi bi-whatsapp" aria-hidden="true"></i>
+                WhatsApp Us
+              </a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <!-- ==================================================================
+           B. Hero Section
+           ================================================================== -->
+      <section id="home" class="hero-section">
+        <div class="container">
+          <div class="row align-items-center gy-5">
+            <div class="col-lg-6">
+              <div class="hero-badge">
+                <span class="hero-badge-dot" aria-hidden="true"></span>
+                <span>
+                  Everyday Services in Hisar 
+                  <!-- &bull; Sector 14 -->
+                </span>
+              </div>
+
+              <h1 class="hero-title">
+                Everyday Help, <span class="text-accent">Made Easy.</span>
+              </h1>
+
+              <p class="hero-subtitle">
+                Reliable everyday services, right at your doorstep. Starting with
+                convenient morning car cleaning in Hisar.
+              </p>
+
+              <div class="d-flex flex-wrap gap-3">
+                <a href="#services" class="btn-hb-primary">
+                  Explore Our Services
+                  <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                </a>
+                <a href="#contact" class="btn-hb-outline">
+                  <i class="bi bi-chat-dots" aria-hidden="true"></i>
+                  Contact Us
+                </a>
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-hb-whatsapp"
+                  data-whatsapp-link
+                >
+                  <i class="bi bi-whatsapp" aria-hidden="true"></i>
+                  WhatsApp
+                </a>
+              </div>
+
+              <div class="hero-pillars" aria-label="Key highlights">
+                <div class="hero-pillar">
+                  <i class="bi bi-house-check-fill" aria-hidden="true"></i>
+                  <span>Doorstep convenience</span>
+                </div>
+                <div class="hero-pillar">
+                  <i class="bi bi-whatsapp" aria-hidden="true"></i>
+                  <span>Direct WhatsApp &amp; phone support</span>
+                </div>
+                <div class="hero-pillar">
+                  <i class="bi bi-geo-alt-fill" aria-hidden="true"></i>
+                  <span>Now serving Sector 14, Hisar</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-6">
+              <div class="hero-visual-wrap">
+                <div class="hero-image-card">
+                  <img
+                    src="assets/images/hero-everyday-help.webp"
+                    alt="Sunlit residential home entrance and tree-lined neighborhood lane representing HelperBoy everyday doorstep services in Hisar"
+                    width="1152"
+                    height="864"
+                    loading="eager"
+                    fetchpriority="high"
+                  />
+                  <div class="hero-floating-card">
+                    <div class="d-flex align-items-center gap-3">
+                      <div class="hero-floating-icon" aria-hidden="true">
+                        <i class="bi bi-stars"></i>
+                      </div>
+                      <div>
+                        <p class="hero-floating-title mb-0">
+                          Built for Everyday Convenience
+                        </p>
+                        <p class="hero-floating-sub">
+                          Launching with daily morning car cleaning in Sector 14, Hisar
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           C. Our Services Section (Dynamic)
+           ================================================================== -->
+      <section id="services" class="section-pad">
+        <div class="container">
+          <div class="text-center mx-auto mb-5 reveal">
+            <span class="section-eyebrow">
+              <i class="bi bi-grid-1x2-fill" aria-hidden="true"></i>
+              Our Services
+            </span>
+            <h2 class="section-title">
+              Services Designed Around Your Everyday Needs
+            </h2>
+            <p class="section-subtitle mx-auto">
+              HelperBoy is built as a local everyday services platform in Hisar.
+              We are starting with doorstep morning car cleaning and will
+              introduce more everyday services as they officially launch.
+            </p>
+          </div>
+
+          <!-- Category filter bar appears automatically when 2+ service categories launch -->
+          <div
+            id="serviceFiltersContainer"
+            class="service-filter-bar d-none"
+            role="group"
+            aria-label="Filter services by category"
+          ></div>
+
+          <!-- Dynamic service cards rendered from js/script.js -->
+          <div id="servicesContainer" class="row g-4 reveal"></div>
+
+          <div class="service-expansion-note reveal">
+            <i class="bi bi-compass-fill" aria-hidden="true"></i>
+            <p>
+              <strong>Growing with your neighborhood:</strong> Morning Car
+              Cleaning in Sector 14, Hisar is our first active service. More
+              everyday local services will appear here as soon as they are
+              officially launched.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           D. Why Choose HelperBoy
+           ================================================================== -->
+      <section id="why-choose-us" class="section-pad section-alt">
+        <div class="container">
+          <div class="text-center mx-auto mb-5 reveal">
+            <span class="section-eyebrow">
+              <i class="bi bi-shield-check" aria-hidden="true"></i>
+              Why Choose HelperBoy
+            </span>
+            <h2 class="section-title">Simple, Dependable Local Assistance</h2>
+            <p class="section-subtitle mx-auto">
+              Whether you need daily car cleaning in Hisar today or additional
+              everyday help as we grow, HelperBoy keeps things straightforward
+              and reliable.
+            </p>
+          </div>
+
+          <div class="row g-4 justify-content-center reveal">
+            <div class="col-md-6 col-lg-4">
+              <article class="feature-card">
+                <div class="feature-icon" aria-hidden="true">
+                  <i class="bi bi-door-open-fill"></i>
+                </div>
+                <h3>Convenient Doorstep Services</h3>
+                <p>
+                  Services delivered right where you live so your mornings and
+                  daily routines stay smooth and hassle-free.
+                </p>
+              </article>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+              <article class="feature-card">
+                <div class="feature-icon" aria-hidden="true">
+                  <i class="bi bi-chat-left-text-fill"></i>
+                </div>
+                <h3>Simple Communication</h3>
+                <p>
+                  No lengthy forms or complicated steps. Reach us directly on
+                  WhatsApp, by phone call, or via email whenever you have a
+                  question.
+                </p>
+              </article>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+              <article class="feature-card">
+                <div class="feature-icon" aria-hidden="true">
+                  <i class="bi bi-people-fill"></i>
+                </div>
+                <h3>Reliable Local Assistance</h3>
+                <p>
+                  Focused on local services in Hisar, starting with dedicated
+                  neighborhood coverage in Sector 14 for consistent daily
+                  support.
+                </p>
+              </article>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+              <article class="feature-card">
+                <div class="feature-icon" aria-hidden="true">
+                  <i class="bi bi-sun-fill"></i>
+                </div>
+                <h3>Everyday Convenience</h3>
+                <p>
+                  Practical help designed around real daily tasks—like keeping
+                  your parked car dusted and clean every morning before you step
+                  out.
+                </p>
+              </article>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+              <article class="feature-card">
+                <div class="feature-icon" aria-hidden="true">
+                  <i class="bi bi-layers-fill"></i>
+                </div>
+                <h3>Expanding Range of Services</h3>
+                <p>
+                  Built as a multi-service everyday brand designed to bring more
+                  helpful household and personal convenience services over time.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           E. Service Areas (Dynamic)
+           ================================================================== -->
+      <section id="service-areas" class="section-pad">
+        <div class="container">
+          <div class="text-center mx-auto mb-5 reveal">
+            <span class="section-eyebrow">
+              <i class="bi bi-geo-alt-fill" aria-hidden="true"></i>
+              Service Areas
+            </span>
+            <h2 class="section-title">Where We Currently Serve</h2>
+            <p class="section-subtitle mx-auto">
+              To keep our doorstep service punctual and dependable, we are
+              launching locally in Sector 14, Hisar before expanding to more
+              neighborhoods.
+            </p>
+          </div>
+
+          <!-- Dynamic location cards rendered from js/script.js -->
+          <div id="serviceAreasContainer" class="row g-4 reveal"></div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           F. About Us
+           ================================================================== -->
+      <section id="about" class="section-pad section-alt">
+        <div class="container">
+          <div class="row align-items-center gy-5 reveal">
+            <div class="col-lg-6">
+              <div class="about-image-frame">
+                <img
+                  src="assets/images/about-convenience.webp"
+                  alt="Clean, sunlit residential porch in a peaceful neighborhood illustrating HelperBoy's focus on everyday convenience in Hisar"
+                  width="1000"
+                  height="750"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+            </div>
+
+            <div class="col-lg-6">
+              <span class="section-eyebrow">
+                <i class="bi bi-info-circle-fill" aria-hidden="true"></i>
+                About Us
+              </span>
+              <h2 class="section-title">Your Everyday Convenience Partner</h2>
+              <p>
+                HelperBoy was created with a simple goal: making everyday tasks
+                easier through convenient, accessible local services in Hisar.
+                Small daily chores take up valuable time and energy, and having
+                dependable neighborhood assistance makes each day smoother.
+              </p>
+              <p>
+                We are starting with a focused, practical doorstep morning car
+                cleaning service in Sector 14, Hisar using clean cloths for
+                regular exterior upkeep. As we grow, HelperBoy aims to expand
+                its range of everyday services over time so residents can rely
+                on one familiar local name for everyday help.
+              </p>
+
+              <div class="d-grid gap-3 mt-4">
+                <div class="about-value-item">
+                  <div class="about-value-icon" aria-hidden="true">
+                    <i class="bi bi-check2-circle"></i>
+                  </div>
+                  <div>
+                    <h3 class="h6 mb-1">Focused Local Launch</h3>
+                    <p class="mb-0 small">
+                      Beginning thoughtfully in Sector 14, Hisar so every
+                      customer receives attentive, consistent service.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="about-value-item">
+                  <div class="about-value-icon" aria-hidden="true">
+                    <i class="bi bi-arrow-up-right-circle"></i>
+                  </div>
+                  <div>
+                    <h3 class="h6 mb-1">Built for Tomorrow's Everyday Needs</h3>
+                    <p class="mb-0 small">
+                      Designed from day one as a multi-service platform that
+                      grows carefully as new services are introduced.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           G. Contact Section (Direct Links Only — No Forms or Inputs)
+           ================================================================== -->
+      <section id="contact" class="section-pad">
+        <div class="container">
+          <div class="contact-banner reveal mb-4">
+            <div class="row align-items-center gy-4 position-relative" style="z-index: 1">
+              <div class="col-lg-7">
+                <span
+                  class="badge rounded-pill px-3 py-2 mb-3 fw-semibold"
+                  style="background: rgba(255, 255, 255, 0.16); color: #ffffff"
+                >
+                  <i class="bi bi-headset me-1" aria-hidden="true"></i>
+                  Direct Contact &bull; Sector 14, Hisar
+                </span>
+                <h2 class="section-title mb-3">Need a Helping Hand?</h2>
+                <p class="mb-0 fs-6" style="max-width: 560px">
+                  Have a question about our services or want to get started? Message us on WhatsApp, give us
+                  a call, or send an email directly.
+                </p>
+              </div>
+              <div class="col-lg-5 d-flex flex-wrap gap-3 justify-content-lg-end">
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-hb-whatsapp"
+                  data-whatsapp-link
+                >
+                  <i class="bi bi-whatsapp" aria-hidden="true"></i>
+                  Chat on WhatsApp
+                </a>
+                <a
+                  href="#"
+                  class="btn-hb-white"
+                  data-phone-link
+                >
+                  <i class="bi bi-telephone-fill" aria-hidden="true"></i>
+                  Call Now
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="row g-4 reveal">
+            <div class="col-md-4">
+              <a
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-channel-card"
+                data-whatsapp-link
+              >
+                <div class="contact-channel-icon is-whatsapp" aria-hidden="true">
+                  <i class="bi bi-whatsapp"></i>
+                </div>
+                <span class="contact-channel-label">WhatsApp</span>
+                <span class="contact-channel-value" data-phone-text></span>
+                <p class="contact-channel-hint">
+                  Quickest way to enquire about morning car cleaning in Sector
+                  14, Hisar.
+                </p>
+              </a>
+            </div>
+
+            <div class="col-md-4">
+              <a
+                href="#"
+                class="contact-channel-card"
+                data-phone-link
+              >
+                <div class="contact-channel-icon" aria-hidden="true">
+                  <i class="bi bi-telephone-fill"></i>
+                </div>
+                <span class="contact-channel-label">Call</span>
+                <span class="contact-channel-value" data-phone-text></span>
+                <p class="contact-channel-hint">
+                  Speak directly with HelperBoy for service details and daily
+                  routine enquiries.
+                </p>
+              </a>
+            </div>
+
+            <div class="col-md-4">
+              <a
+                href="#"
+                class="contact-channel-card"
+                data-email-link
+              >
+                <div class="contact-channel-icon" aria-hidden="true">
+                  <i class="bi bi-envelope-fill"></i>
+                </div>
+                <span class="contact-channel-label">Email</span>
+                <span class="contact-channel-value" data-email-text></span>
+                <p class="contact-channel-hint">
+                  Write to us anytime for general questions or service
+                  enquiries.
+                </p>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ====================================================================
+         H. Footer
+         ==================================================================== -->
+    <footer class="hb-footer">
+      <div class="container">
+        <div class="row gy-4">
+          <div class="col-lg-4">
+            <a class="brand-lockup mb-3" href="#home" aria-label="HelperBoy Home">
+              <svg
+                class="brand-mark"
+                viewBox="0 0 64 64"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+              >
+                <defs>
+                  <linearGradient
+                    id="footerLogoGrad"
+                    x1="6"
+                    y1="6"
+                    x2="58"
+                    y2="58"
+                    gradientUnits="userSpaceOnUse"
+                  >
+                    <stop offset="0%" stop-color="#0B1F3A" />
+                    <stop offset="100%" stop-color="#2563EB" />
+                  </linearGradient>
+                </defs>
+                <rect x="0" y="0" width="64" height="64" rx="16" fill="url(#footerLogoGrad)" />
+                <path
+                  d="M19 19V45M19 32H35M35 19V45"
+                  stroke="#FFFFFF"
+                  stroke-width="5.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <circle cx="46" cy="22" r="4.5" fill="#60A5FA" />
+              </svg>
+              <span class="brand-wordmark">Helper<span>Boy</span></span>
+            </a>
+            <p class="fw-semibold mb-2" style="color: var(--text-primary)">
+              Everyday Help, Made Easy.
+            </p>
+            <p class="small mb-0">
+              A local multi-service platform for everyday doorstep convenience
+              in Hisar, Haryana—starting with morning car cleaning and expanding
+              to more everyday services over time.
+            </p>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-2 offset-lg-1">
+            <h2 class="footer-heading">Quick Links</h2>
+            <ul class="footer-links">
+              <li><a href="#home">Home</a></li>
+              <li><a href="#services">Our Services</a></li>
+              <li><a href="#service-areas">Service Areas</a></li>
+              <li><a href="#about">About Us</a></li>
+            </ul>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3">
+            <h2 class="footer-heading">Contact Details</h2>
+            <ul class="footer-links">
+              <li>
+                <a href="#" data-phone-link>
+                  <i class="bi bi-telephone me-1" aria-hidden="true"></i>
+                  <span data-phone-text></span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-whatsapp-link
+                >
+                  <i class="bi bi-whatsapp me-1" aria-hidden="true"></i>
+                  WhatsApp: <span data-phone-text></span>
+                </a>
+              </li>
+              <li>
+                <a href="#" data-email-link>
+                  <i class="bi bi-envelope me-1" aria-hidden="true"></i>
+                  <span data-email-text></span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-md-4 col-lg-2">
+            <h2 class="footer-heading">Currently Serving</h2>
+            <p class="small mb-2 d-flex align-items-start gap-2">
+              <i
+                class="bi bi-geo-alt-fill mt-1"
+                style="color: var(--accent-primary)"
+                aria-hidden="true"
+              ></i>
+              <span id="footerCurrentlyServing">Sector 14, Hisar</span>
+            </p>
+            <p class="small mb-0" style="color: var(--text-muted)">
+              Haryana, India
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="footer-bottom d-flex flex-column flex-sm-row align-items-center justify-content-between gap-2 text-center text-sm-start"
+        >
+          <p class="mb-0">
+            &copy; <span id="currentYear">2026</span> HelperBoy. All rights
+            reserved.
+          </p>
+          <p class="mb-0">Everyday Help, Made Easy.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button (Tablet & Desktop) -->
+    <a
+      href="#"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="floating-whatsapp d-none d-md-inline-flex"
+      aria-label="Chat with HelperBoy on WhatsApp"
+      data-whatsapp-link
+    >
+      <i class="bi bi-whatsapp" aria-hidden="true"></i>
+      <span>WhatsApp Us</span>
+    </a>
+
+    <!-- Sticky Mobile Bottom CTA Bar -->
+    <div class="mobile-sticky-cta d-md-none" role="region" aria-label="Quick contact actions">
+      <div class="d-flex gap-2">
+        <a
+          href="#"
+          class="btn-hb-outline flex-fill py-2"
+          data-phone-link
+        >
+          <i class="bi bi-telephone-fill" aria-hidden="true"></i>
+          Call
+        </a>
+        <a
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-hb-whatsapp flex-fill py-2"
+          data-whatsapp-link
+        >
+          <i class="bi bi-whatsapp" aria-hidden="true"></i>
+          WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <!-- Bootstrap 5.3 Bundle JS (No jQuery) -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- Single Source of Truth Business Configuration -->
+    <script src="js/config.js"></script>
+
+    <!-- HelperBoy Application Script -->
+    <script src="js/script.js"></script>
+  </body>
+</html>

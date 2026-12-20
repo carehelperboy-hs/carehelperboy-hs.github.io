@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Update the sitemap URL with the final production domain before deployment
+Sitemap: https://helperboy.com/sitemap.xml
