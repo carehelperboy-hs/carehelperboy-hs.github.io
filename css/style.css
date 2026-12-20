@@ -1163,6 +1163,10 @@ a:hover {
   flex-shrink: 0;
 }
 
+.price-feature-list .price-feature-full {
+  grid-column: 1 / -1;
+}
+
 .price-meta-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
