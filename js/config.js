@@ -37,7 +37,7 @@ const services = [
     category: "Vehicle Care",
     status: "active",
     highlights: [
-      "Scratch-free exterior car wipe-down",
+      "Gentle exterior cleaning with microfiber cloths",
       "Cleaned right at your doorstep",
       "Ready before you head out",
     ],
