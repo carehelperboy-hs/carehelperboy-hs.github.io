@@ -12,16 +12,18 @@
     <meta name="theme-color" content="#0B1F3A" />
 
     <!-- Canonical URL placeholder (update with final production domain) -->
-    <link rel="canonical" href="https://helperboy.in/" />
+    <link rel="canonical" href="https://helperboy.com/" />
 
     <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+    <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" type="image/png" sizes="96x96" href="assets/images/favicon-96.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png" />
 
     <!-- Open Graph Metadata -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="HelperBoy" />
     <meta property="og:locale" content="en_IN" />
-    <meta property="og:url" content="https://helperboy.in/" />
+    <meta property="og:url" content="https://helperboy.com/" />
     <meta property="og:title" content="HelperBoy | Everyday Services in Hisar" />
     <meta
       property="og:description"
@@ -29,7 +31,7 @@
     />
     <meta
       property="og:image"
-      content="https://helperboy.in/assets/images/hero-everyday-help.webp"
+      content="https://helperboy.com/assets/images/hero-everyday-help.webp"
     />
     <meta
       property="og:image:alt"
@@ -45,7 +47,7 @@
     />
     <meta
       name="twitter:image"
-      content="https://helperboy.in/assets/images/hero-everyday-help.webp"
+      content="https://helperboy.com/assets/images/hero-everyday-help.webp"
     />
 
     <!-- Prevent theme flash before stylesheet paints -->
@@ -107,37 +109,18 @@
       >
         <div class="container">
           <a class="brand-lockup" href="#home" aria-label="HelperBoy Home">
-            <svg
-              class="brand-mark"
-              viewBox="0 0 64 64"
-              fill="none"
-              xmlns="http://www.w3.org/2000/svg"
-              aria-hidden="true"
-            >
-              <defs>
-                <linearGradient
-                  id="navLogoGrad"
-                  x1="6"
-                  y1="6"
-                  x2="58"
-                  y2="58"
-                  gradientUnits="userSpaceOnUse"
-                >
-                  <stop offset="0%" stop-color="#0B1F3A" />
-                  <stop offset="100%" stop-color="#2563EB" />
-                </linearGradient>
-              </defs>
-              <rect x="0" y="0" width="64" height="64" rx="16" fill="url(#navLogoGrad)" />
-              <path
-                d="M19 19V45M19 32H35M35 19V45"
-                stroke="#FFFFFF"
-                stroke-width="5.5"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              />
-              <circle cx="46" cy="22" r="4.5" fill="#60A5FA" />
-            </svg>
-            <span class="brand-wordmark">Helper<span>Boy</span></span>
+            <img
+              src="assets/images/logo-mark.webp"
+              alt=""
+              class="brand-logo"
+              width="238"
+              height="256"
+              decoding="async"
+            />
+            <span class="brand-text">
+              <span class="brand-wordmark">Helper<span>Boy</span></span>
+              <span class="brand-tagline">Home &amp; Personal Services</span>
+            </span>
           </a>
 
           <div class="d-flex align-items-center gap-2 d-lg-none">
@@ -691,38 +674,20 @@
       <div class="container">
         <div class="row gy-4">
           <div class="col-lg-4">
-            <a class="brand-lockup mb-3" href="#home" aria-label="HelperBoy Home">
-              <svg
-                class="brand-mark"
-                viewBox="0 0 64 64"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-                aria-hidden="true"
-              >
-                <defs>
-                  <linearGradient
-                    id="footerLogoGrad"
-                    x1="6"
-                    y1="6"
-                    x2="58"
-                    y2="58"
-                    gradientUnits="userSpaceOnUse"
-                  >
-                    <stop offset="0%" stop-color="#0B1F3A" />
-                    <stop offset="100%" stop-color="#2563EB" />
-                  </linearGradient>
-                </defs>
-                <rect x="0" y="0" width="64" height="64" rx="16" fill="url(#footerLogoGrad)" />
-                <path
-                  d="M19 19V45M19 32H35M35 19V45"
-                  stroke="#FFFFFF"
-                  stroke-width="5.5"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                />
-                <circle cx="46" cy="22" r="4.5" fill="#60A5FA" />
-              </svg>
-              <span class="brand-wordmark">Helper<span>Boy</span></span>
+            <a class="brand-lockup brand-lockup--footer mb-3" href="#home" aria-label="HelperBoy Home">
+              <img
+                src="assets/images/logo-mark.webp"
+                alt=""
+                class="brand-logo"
+                width="238"
+                height="256"
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="brand-text">
+                <span class="brand-wordmark">Helper<span>Boy</span></span>
+                <span class="brand-tagline">Home &amp; Personal Services</span>
+              </span>
             </a>
             <p class="fw-semibold mb-2" style="color: var(--text-primary)">
               Everyday Help, Made Easy.
@@ -745,7 +710,7 @@
             </ul>
           </div>
 
-          <div class="col-6 col-md-4 col-lg-3">
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3">
             <h2 class="footer-heading">Contact Details</h2>
             <ul class="footer-links">
               <li>

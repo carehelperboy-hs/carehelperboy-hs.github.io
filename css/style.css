@@ -341,6 +341,33 @@ a:hover {
   align-items: center;
   gap: 0.65rem;
   text-decoration: none;
+  flex-shrink: 0;
+}
+
+.brand-logo {
+  display: block;
+  height: 56px;
+  width: auto;
+  flex-shrink: 0;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.brand-tagline {
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  font-weight: 500;
+  line-height: 1;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.brand-lockup--footer .brand-logo {
+  height: 72px;
 }
 
 .brand-mark {
@@ -1530,12 +1557,14 @@ a:hover {
   padding: 0;
   margin: 0;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 0.55rem;
 }
 
 .footer-links a {
   color: var(--text-secondary);
   font-size: 0.94rem;
+  overflow-wrap: anywhere;
 }
 
 .footer-links a:hover {
@@ -1658,7 +1687,33 @@ a:hover {
   }
 }
 
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .hb-navbar .brand-tagline {
+    display: none;
+  }
+
+  .hb-navbar .nav-link {
+    padding-inline: 0.6rem;
+    font-size: 0.9rem;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 359.98px) {
+  .hb-navbar .brand-tagline {
+    display: none;
+  }
+}
+
 @media (max-width: 767.98px) {
+  .brand-logo {
+    height: 48px;
+  }
+
+  .brand-lockup--footer .brand-logo {
+    height: 64px;
+  }
+
   body {
     padding-bottom: 72px; /* Space for mobile sticky CTA bar */
   }

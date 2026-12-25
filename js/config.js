@@ -23,7 +23,7 @@ const businessConfig = {
   state: "Haryana",
   country: "India",
   countryCode: "IN",
-  websiteUrl: "https://helperboy.in/",
+  websiteUrl: "https://helperboy.com/",
   defaultWhatsAppMessage:
     "Hello HelperBoy, I would like to know more about your everyday services in Hisar.",
 };
