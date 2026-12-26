@@ -24,6 +24,10 @@ const businessConfig = {
   country: "India",
   countryCode: "IN",
   websiteUrl: "https://helperboy.com/",
+  social: {
+    facebook: "https://www.facebook.com/care.helperboy",
+    instagram: "https://www.instagram.com/care.helperboy",
+  },
   defaultWhatsAppMessage:
     "Hello HelperBoy, I would like to know more about your everyday services in Hisar.",
 };

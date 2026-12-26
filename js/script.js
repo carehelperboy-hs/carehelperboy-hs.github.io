@@ -688,6 +688,19 @@ function syncBusinessInfo() {
     el.textContent = businessConfig.email;
   });
 
+  if (businessConfig.social) {
+    if (businessConfig.social.facebook) {
+      document.querySelectorAll("[data-facebook-link]").forEach((link) => {
+        link.setAttribute("href", businessConfig.social.facebook);
+      });
+    }
+    if (businessConfig.social.instagram) {
+      document.querySelectorAll("[data-instagram-link]").forEach((link) => {
+        link.setAttribute("href", businessConfig.social.instagram);
+      });
+    }
+  }
+
   document.querySelectorAll("[data-brand-name]").forEach((el) => {
     el.textContent = businessConfig.name;
   });
@@ -745,6 +758,13 @@ function syncSeoAndStructuredData() {
       addressCountry: businessConfig.countryCode || businessConfig.country,
     },
   };
+
+  if (businessConfig.social) {
+    const socialLinks = Object.values(businessConfig.social).filter(Boolean);
+    if (socialLinks.length > 0) {
+      structuredData.sameAs = socialLinks;
+    }
+  }
 
   if (availableAreas.length > 0) {
     structuredData.areaServed =
