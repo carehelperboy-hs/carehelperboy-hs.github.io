@@ -1855,3 +1855,146 @@ a:hover {
     text-align: center;
   }
 }
+
+/* Grid tracks may shrink below their preferred width on very narrow screens */
+.price-feature-list {
+  grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr));
+}
+
+.price-meta-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+}
+
+.price-amount-box {
+  max-width: 100%;
+}
+
+.contact-banner .badge {
+  max-width: 100%;
+  white-space: normal;
+}
+
+/* Comfortable touch targets */
+.hb-navbar .navbar-toggler {
+  min-width: 44px;
+  min-height: 42px;
+}
+
+.footer-links {
+  gap: 0;
+}
+
+.footer-links a {
+  display: inline-block;
+  padding: 0.4rem 0;
+}
+
+@media (min-width: 992px) {
+  .w-lg-auto {
+    width: auto !important;
+  }
+
+  .hb-navbar .btn-hb-whatsapp {
+    white-space: nowrap;
+  }
+}
+
+/* Keep the open menu scrollable when it is taller than the screen */
+@media (max-width: 991.98px) {
+  .hb-navbar .navbar-collapse {
+    --menu-bottom-offset: 0px;
+    max-height: calc(100vh - var(--navbar-height) - 1.25rem - var(--menu-bottom-offset));
+    max-height: calc(100dvh - var(--navbar-height) - 1.25rem - var(--menu-bottom-offset));
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .hb-navbar .navbar-collapse {
+    --menu-bottom-offset: 72px; /* Height of the mobile sticky CTA bar */
+  }
+}
+
+/* Keep the footer's last line clear of the floating WhatsApp button */
+@media (min-width: 768px) {
+  .hb-footer {
+    padding-bottom: 6rem;
+  }
+}
+
+/* Even, full-width actions on phones */
+@media (max-width: 575.98px) {
+  .hero-actions > *,
+  .contact-actions > *,
+  .price-card-footer > *,
+  .area-card .btn-hb-outline,
+  .service-card .btn-hb-whatsapp {
+    width: 100%;
+    min-height: 52px;
+    padding-inline: 1rem;
+    text-align: center;
+  }
+
+  .hero-actions > :not(:first-child) {
+    flex: 1 1 150px; /* Side by side from 360px, stacked below */
+    width: auto;
+  }
+
+  .price-card-featured .price-offer-banner {
+    padding-inline: 1.35rem;
+  }
+}
+
+@media (max-width: 359.98px) {
+  .hb-navbar .brand-lockup {
+    gap: 0.4rem;
+    margin-right: 0;
+  }
+
+  .hb-navbar .brand-logo {
+    height: 36px;
+  }
+
+  .hb-navbar .brand-wordmark {
+    font-size: 1.1rem;
+  }
+
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .price-card-header,
+  .price-card-body,
+  .price-card-footer {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .price-card-featured .price-amount-box {
+    padding: 0.85rem 1rem;
+  }
+
+  .price-card-featured .price-amount {
+    font-size: 2.1rem;
+  }
+
+  .price-amount-row {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+
+  .contact-banner,
+  .area-card {
+    padding: 1.35rem;
+  }
+
+  .mobile-sticky-cta {
+    padding-inline: 0.75rem;
+  }
+
+  .mobile-sticky-cta .flex-fill {
+    padding-inline: 0.6rem;
+    min-width: 0;
+  }
+}
