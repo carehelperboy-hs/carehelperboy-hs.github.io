@@ -1865,8 +1865,141 @@ a:hover {
   grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
 }
 
-.price-amount-box {
+.price-card-header > * {
+  min-width: 0;
   max-width: 100%;
+}
+
+.price-amount-row {
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  max-width: 100%;
+}
+
+.price-original,
+.price-amount,
+.price-period,
+.hero-offer-strike {
+  white-space: nowrap;
+}
+
+.hero-offer-strike {
+  display: inline-block;
+}
+
+.hero-offer-card,
+.hero-offer-text {
+  max-width: 100%;
+  min-width: 0;
+}
+
+/* Phones: the price box fills the card, so it can never be cut at the edge,
+   even with enlarged system font or display size */
+@media (max-width: 575.98px) {
+  .price-card-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .price-card-header > div:first-child {
+    width: 100%;
+  }
+
+  .price-card-featured .price-amount-box {
+    display: flex;
+    width: 100%;
+    align-items: flex-start;
+    padding: 1rem;
+  }
+
+  .price-amount-row {
+    justify-content: flex-start;
+  }
+
+  .price-card-featured .price-amount {
+    font-size: clamp(2rem, 11vw, 2.75rem);
+  }
+}
+
+/* Stay inside the screen when the visitor uses larger text */
+.follow-panel-links {
+  flex-wrap: wrap;
+}
+
+.mobile-sticky-cta .flex-fill {
+  min-width: 0;
+  padding-inline: 0.6rem;
+}
+
+.hero-floating-card,
+.about-value-item {
+  overflow-wrap: anywhere;
+}
+
+.brand-lockup--footer {
+  max-width: 100%;
+}
+
+.brand-lockup--footer .brand-text {
+  min-width: 0;
+}
+
+.brand-lockup--footer .brand-tagline {
+  white-space: normal;
+}
+
+@media (max-width: 767.98px) {
+  .follow-link {
+    flex: 1 1 auto;
+  }
+}
+
+/* Keep logo and menu buttons on one row */
+@media (max-width: 991.98px) {
+  .hb-navbar .brand-lockup {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+
+  .hb-navbar .brand-text {
+    min-width: 0;
+  }
+
+  .hb-navbar .brand-tagline {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    line-height: 1.25;
+  }
+
+  .hb-navbar .brand-lockup + div {
+    flex-shrink: 0;
+  }
+}
+
+/* Pin the offer arrow to the right instead of letting it wrap */
+@media (max-width: 575.98px) {
+  .hero-offer-card {
+    padding-right: 2.75rem;
+  }
+
+  .hero-offer-arrow {
+    position: absolute;
+    top: 50%;
+    right: 1rem;
+    margin-top: -0.75em;
+  }
+}
+
+@media (min-width: 992px) {
+  .hb-navbar .navbar-collapse {
+    min-width: 0;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+
+  .hb-navbar .navbar-nav {
+    flex-wrap: wrap;
+  }
 }
 
 .contact-banner .badge {
@@ -1969,19 +2102,6 @@ a:hover {
   .price-card-footer {
     padding-left: 1rem;
     padding-right: 1rem;
-  }
-
-  .price-card-featured .price-amount-box {
-    padding: 0.85rem 1rem;
-  }
-
-  .price-card-featured .price-amount {
-    font-size: 2.1rem;
-  }
-
-  .price-amount-row {
-    flex-wrap: wrap;
-    justify-content: flex-end;
   }
 
   .contact-banner,
