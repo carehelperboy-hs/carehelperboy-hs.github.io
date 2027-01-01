@@ -1023,6 +1023,110 @@ a:hover {
    Prices Section
    ========================================================================== */
 
+.car-type-selector-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.85rem;
+  margin-bottom: 2.25rem;
+}
+
+.car-type-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.car-type-label i {
+  color: var(--accent-primary);
+  font-size: 1rem;
+}
+
+.car-type-toggle {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.3rem;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-pill);
+  box-shadow: var(--shadow-sm);
+  gap: 0.25rem;
+}
+
+.car-type-option {
+  position: relative;
+  margin: 0;
+  cursor: pointer;
+}
+
+.car-type-option input[type="radio"] {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+  pointer-events: none;
+}
+
+.car-type-option span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem 1.2rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  transition: background-color var(--transition-fast), color var(--transition-fast),
+    box-shadow var(--transition-fast);
+  user-select: none;
+}
+
+.car-type-option:hover span {
+  color: var(--text-primary);
+}
+
+.car-type-option input[type="radio"]:checked + span {
+  background: var(--cta-gradient);
+  color: #ffffff;
+  box-shadow: var(--shadow-sm);
+}
+
+.car-type-option input[type="radio"]:focus-visible + span {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 2px;
+}
+
+.price-transparency-note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  margin: 2rem auto 0;
+  padding: 0.8rem 1.35rem;
+  max-width: 620px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-pill);
+  box-shadow: var(--shadow-sm);
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  text-align: center;
+}
+
+.price-transparency-note i {
+  color: var(--accent-primary);
+  font-size: 1.05rem;
+  flex-shrink: 0;
+}
+
+.price-transparency-note strong {
+  color: var(--text-primary);
+}
+
 .price-card {
   display: flex;
   flex-direction: column;
@@ -2170,11 +2274,11 @@ a:hover {
 }
 
 /* Keep the footer's last line clear of the floating WhatsApp button */
-@media (min-width: 768px) {
+/* @media (min-width: 768px) {
   .hb-footer {
     padding-bottom: 6rem;
   }
-}
+} */
 
 /* Even, full-width actions on phones */
 @media (max-width: 575.98px) {

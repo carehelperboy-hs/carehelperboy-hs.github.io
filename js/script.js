@@ -911,6 +911,42 @@ function initScrollReveal() {
 }
 
 /* ==========================================================================
+   9.5. Car Type Pricing Selector
+   ========================================================================== */
+
+function initCarTypePricing() {
+  const carTypeInputs = document.querySelectorAll('input[name="carType"]');
+  const regularPriceEls = document.querySelectorAll("[data-plan-regular-price]");
+
+  if (carTypeInputs.length === 0 || regularPriceEls.length === 0) return;
+
+  const SUV_SURCHARGE = 100;
+
+  function updatePrices(carType) {
+    const selectedType = carType === "suv" ? "suv" : "hatchback";
+    const extra = selectedType === "suv" ? SUV_SURCHARGE : 0;
+
+    regularPriceEls.forEach((el) => {
+      const basePrice = Number(el.getAttribute("data-plan-regular-price"));
+      if (Number.isNaN(basePrice)) return;
+      const finalPrice = basePrice + extra;
+      el.textContent = `\u20B9${finalPrice.toLocaleString("en-IN")}`;
+    });
+  }
+
+  carTypeInputs.forEach((input) => {
+    input.addEventListener("change", () => {
+      if (input.checked) {
+        updatePrices(input.value);
+      }
+    });
+  });
+
+  const checkedInput = document.querySelector('input[name="carType"]:checked');
+  updatePrices(checkedInput ? checkedInput.value : "hatchback");
+}
+
+/* ==========================================================================
    10. Bootstrap Application
    ========================================================================== */
 
@@ -922,4 +958,5 @@ document.addEventListener("DOMContentLoaded", () => {
   syncSeoAndStructuredData();
   initNavigation();
   initScrollReveal();
+  initCarTypePricing();
 });
