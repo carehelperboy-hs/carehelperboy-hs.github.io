@@ -635,6 +635,81 @@ a:hover {
   }
 }
 
+/* Keep pill, price, and arrow on one row above phone widths */
+@media (min-width: 576px) {
+  .hero-offer-card {
+    flex-wrap: nowrap;
+  }
+
+  .hero-offer-pill,
+  .hero-offer-arrow {
+    flex-shrink: 0;
+  }
+
+  .hero-offer-text {
+    white-space: nowrap;
+  }
+}
+
+/* Mid-size screens: compact the offer so it still fits on one row */
+@media (min-width: 576px) and (max-width: 767.98px) {
+  .hero-offer-card {
+    width: 100%;
+    gap: 0.5rem 0.6rem;
+    padding: 0.75rem 0.9rem;
+  }
+
+  .hero-offer-pill {
+    font-size: 0.78rem;
+    padding: 0.32rem 0.7rem;
+  }
+
+  .hero-offer-text {
+    font-size: 0.92rem;
+  }
+
+  .hero-offer-text strong {
+    font-size: 1.08rem;
+  }
+
+  .hero-offer-strike {
+    font-size: 0.78rem;
+  }
+
+  .hero-offer-arrow {
+    font-size: 1.15rem;
+  }
+}
+
+/* Early desktop: the hero column is too narrow for one line, so keep a clean two-line card */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .hero-offer-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      "pill arrow"
+      "text arrow";
+    align-items: center;
+    width: 100%;
+    gap: 0.45rem 0.85rem;
+    padding: 0.85rem 1.1rem;
+  }
+
+  .hero-offer-pill {
+    grid-area: pill;
+    justify-self: start;
+  }
+
+  .hero-offer-text {
+    grid-area: text;
+  }
+
+  .hero-offer-arrow {
+    grid-area: arrow;
+    justify-self: end;
+  }
+}
+
 .hero-pillars {
   display: flex;
   flex-wrap: wrap;
@@ -1947,6 +2022,56 @@ a:hover {
   margin-top: 1rem;
 }
 
+/* ==========================================================================
+   404 / Error Page
+   ========================================================================== */
+
+.error-page {
+  padding: 4.5rem 0 5.5rem;
+}
+
+.error-card {
+  max-width: 640px;
+  margin: 0 auto;
+  text-align: center;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  padding: 2.5rem 1.75rem;
+}
+
+.error-code {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 4.5rem;
+  padding: 0.35rem 0.9rem;
+  margin-bottom: 1.15rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--accent-soft);
+  color: var(--accent-primary);
+  font-family: var(--font-heading);
+  font-size: 0.9rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.error-card .section-title {
+  margin-bottom: 0.85rem;
+}
+
+.error-card p {
+  margin-bottom: 1.75rem;
+}
+
+.error-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.85rem;
+}
+
 .legal-contact-box a {
   color: var(--accent-primary);
   font-weight: 500;
@@ -2005,13 +2130,18 @@ a:hover {
    ========================================================================== */
 
 .reveal {
+  opacity: 1;
+  transform: none;
+}
+
+html.scroll-reveal .reveal {
   opacity: 0;
   transform: translateY(20px);
   transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1),
     transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.reveal.is-visible {
+html.scroll-reveal .reveal.is-visible {
   opacity: 1;
   transform: translateY(0);
 }
@@ -2021,7 +2151,8 @@ a:hover {
     scroll-behavior: auto;
   }
 
-  .reveal {
+  .reveal,
+  html.scroll-reveal .reveal {
     opacity: 1;
     transform: none;
     transition: none;
@@ -2306,6 +2437,7 @@ a:hover {
 @media (max-width: 575.98px) {
   .hero-actions > *,
   .contact-actions > *,
+  .error-actions > *,
   .price-card-footer > *,
   .area-card .btn-hb-outline,
   .service-card .btn-hb-whatsapp {

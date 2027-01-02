@@ -2,7 +2,9 @@
  * HelperBoy — Single Source of Truth for Business, Services & Locations
  *
  * Manage all business details, active/inactive services, and per-service
- * location availability ONLY in this file.
+ * location availability in this file. If phone, email, WhatsApp, or the
+ * currently active services change, also update the matching HTML fallbacks
+ * so contact links and service cards still work when scripts fail.
  *
  * Independent Location Rules:
  * - Each service owns its own `locations` array.
@@ -29,7 +31,7 @@ const businessConfig = {
     instagram: "https://www.instagram.com/care.helperboy",
   },
   defaultWhatsAppMessage:
-    "Hello HelperBoy, I would like to know more about your everyday services in Hisar.",
+    "Hello HelperBoy, I would like to know more about morning car cleaning in Sector 14, Hisar.",
 };
 
 const services = [

@@ -14,9 +14,12 @@
    single source of truth.
    ========================================================================== */
 
-if (typeof businessConfig === "undefined" || typeof services === "undefined") {
-  throw new Error(
-    "businessConfig or services is missing. Ensure js/config.js is loaded before js/script.js."
+const hasSiteConfig =
+  typeof businessConfig !== "undefined" && typeof services !== "undefined";
+
+if (!hasSiteConfig) {
+  console.warn(
+    "businessConfig or services is missing. Contact and service HTML fallbacks will be used."
   );
 }
 
@@ -749,7 +752,7 @@ function syncSeoAndStructuredData() {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     name: businessConfig.name,
-    description: `${businessConfig.name} is a local everyday services brand in ${businessConfig.city}, ${businessConfig.state}, offering doorstep convenience.`,
+    description: `${businessConfig.name} offers morning car cleaning at the doorstep in Sector 14, ${businessConfig.city}, ${businessConfig.state}.`,
     url: businessConfig.websiteUrl,
     email: businessConfig.email,
     telephone: businessConfig.phone,
@@ -784,7 +787,7 @@ function syncSeoAndStructuredData() {
   if (activeServicesWithLocations.length > 0) {
     structuredData.hasOfferCatalog = {
       "@type": "OfferCatalog",
-      name: "Everyday Services",
+      name: "Morning Car Cleaning",
       itemListElement: activeServicesWithLocations.map(
         ({ service, availableLocations }) => ({
           "@type": "Offer",
@@ -835,6 +838,29 @@ function initNavigation() {
   };
   handleScroll();
   window.addEventListener("scroll", handleScroll, { passive: true });
+
+  const setNavToggleState = (isOpen) => {
+    document.querySelectorAll(".navbar-toggler").forEach((btn) => {
+      btn.setAttribute("aria-expanded", String(isOpen));
+      btn.setAttribute(
+        "aria-label",
+        isOpen ? "Close navigation menu" : "Open navigation menu"
+      );
+      const icon = btn.querySelector("[data-nav-toggle-icon]");
+      if (icon) {
+        icon.className = isOpen ? "bi bi-x-lg fs-4" : "bi bi-list fs-4";
+      }
+    });
+  };
+
+  if (navCollapseEl) {
+    navCollapseEl.addEventListener("shown.bs.collapse", () => {
+      setNavToggleState(true);
+    });
+    navCollapseEl.addEventListener("hidden.bs.collapse", () => {
+      setNavToggleState(false);
+    });
+  }
 
   // Close mobile menu after clicking any anchor link
   navLinks.forEach((link) => {
@@ -890,9 +916,10 @@ function initScrollReveal() {
   if (revealItems.length === 0) return;
 
   if (!("IntersectionObserver" in window)) {
-    revealItems.forEach((item) => item.classList.add("is-visible"));
     return;
   }
+
+  document.documentElement.classList.add("scroll-reveal");
 
   const observer = new IntersectionObserver(
     (entries, obs) => {
@@ -974,10 +1001,12 @@ function initCarTypePricing() {
 
 document.addEventListener("DOMContentLoaded", () => {
   initTheme();
-  syncBusinessInfo();
-  renderServices();
-  renderServiceAreas();
-  syncSeoAndStructuredData();
+  if (hasSiteConfig) {
+    syncBusinessInfo();
+    renderServices();
+    renderServiceAreas();
+    syncSeoAndStructuredData();
+  }
   initNavigation();
   initScrollReveal();
   initCarTypePricing();
