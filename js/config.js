@@ -25,7 +25,7 @@ const businessConfig = {
   state: "Haryana",
   country: "India",
   countryCode: "IN",
-  websiteUrl: "https://helperboy.com/",
+  websiteUrl: "https://www.helperboy.com/",
   social: {
     facebook: "https://www.facebook.com/care.helperboy",
     instagram: "https://www.instagram.com/care.helperboy",
