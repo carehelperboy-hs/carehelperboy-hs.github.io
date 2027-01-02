@@ -89,7 +89,7 @@
     />
 
     <!-- Custom Stylesheet -->
-    <link rel="stylesheet" href="css/style.css?v=20261227" />
+    <link rel="stylesheet" href="css/style.css?v=20270101b" />
 
     <!-- LocalBusiness Structured Data (JSON-LD) — populated dynamically from js/config.js -->
     <script id="localBusinessJsonLd" type="application/ld+json"></script>
@@ -413,7 +413,7 @@
                     <div class="price-offer-tag">50% OFF &bull; 1st Month</div>
                     <div class="price-amount-row">
                       <span class="price-original" data-plan-regular-price="799">&#8377;799</span>
-                      <span class="price-amount">&#8377;399</span>
+                      <span class="price-amount" data-plan-first-month-price="799">&#8377;399</span>
                       <span class="price-period">/1st month</span>
                     </div>
                     <span class="price-regular-note">Then <span data-plan-regular-price="799">&#8377;799</span>/month</span>
@@ -506,7 +506,7 @@
                     <div class="price-offer-tag">50% OFF &bull; 1st Month</div>
                     <div class="price-amount-row">
                       <span class="price-original" data-plan-regular-price="999">&#8377;999</span>
-                      <span class="price-amount">&#8377;499</span>
+                      <span class="price-amount" data-plan-first-month-price="999">&#8377;499</span>
                       <span class="price-period">/1st month</span>
                     </div>
                     <span class="price-regular-note">Then <span data-plan-regular-price="999">&#8377;999</span>/month</span>
@@ -550,7 +550,8 @@
                       <div>
                         <span class="price-meta-label">Cleaning method</span>
                         <p class="price-meta-value mb-0">
-                          Dry cleaning using microfiber cloths and dusters
+                          Dry exterior cleaning with microfiber cloths, plus
+                          weekly vacuum, dashboard cleaning, and tyre polishing
                         </p>
                       </div>
                     </div>
@@ -581,7 +582,7 @@
           <div class="price-transparency-note reveal">
             <i class="bi bi-shield-check" aria-hidden="true"></i>
             <span>
-              <strong>No hidden charges</strong> &mdash; Transparent monthly pricing with everything clearly included.
+              <strong>No hidden charges</strong> &mdash; Transparent monthly pricing with everything clearly included. Plan contents are listed on each card and in our <a href="terms">Terms &amp; Conditions</a>.
             </span>
           </div>
         </div>
@@ -884,6 +885,7 @@
               <li><a href="#service-areas">Service Areas</a></li>
               <li><a href="#about">About Us</a></li>
               <li><a href="terms">Terms &amp; Conditions</a></li>
+              <li><a href="privacy">Privacy Policy</a></li>
             </ul>
           </div>
 
@@ -941,6 +943,8 @@
           </p>
           <div class="footer-bottom-meta d-flex flex-wrap align-items-center justify-content-center gap-3">
             <a href="terms" class="footer-legal-link">Terms &amp; Conditions</a>
+            <span class="footer-bottom-sep" aria-hidden="true">&middot;</span>
+            <a href="privacy" class="footer-legal-link">Privacy Policy</a>
             <span class="footer-bottom-sep" aria-hidden="true">&middot;</span>
             <span>Everyday Help, Made Easy.</span>
           </div>

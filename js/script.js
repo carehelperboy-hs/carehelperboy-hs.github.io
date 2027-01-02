@@ -729,13 +729,15 @@ function syncSeoAndStructuredData() {
 
   const availableAreas = getAggregatedServiceAreas();
 
-  // Keep canonical & Open Graph URLs synchronized with businessConfig
+  // Keep homepage canonical & Open Graph URLs synchronized with businessConfig.
+  // Legal pages keep their own page-specific URLs.
+  const isHomePage = Boolean(document.getElementById("localBusinessJsonLd"));
   const canonicalEl = document.querySelector('link[rel="canonical"]');
-  if (canonicalEl && businessConfig.websiteUrl) {
+  if (isHomePage && canonicalEl && businessConfig.websiteUrl) {
     canonicalEl.setAttribute("href", businessConfig.websiteUrl);
   }
   const ogUrlEl = document.querySelector('meta[property="og:url"]');
-  if (ogUrlEl && businessConfig.websiteUrl) {
+  if (isHomePage && ogUrlEl && businessConfig.websiteUrl) {
     ogUrlEl.setAttribute("content", businessConfig.websiteUrl);
   }
   const ogSiteNameEl = document.querySelector('meta[property="og:site_name"]');
@@ -914,9 +916,24 @@ function initScrollReveal() {
    9.5. Car Type Pricing Selector
    ========================================================================== */
 
+function formatInrPrice(amount) {
+  return `\u20B9${amount.toLocaleString("en-IN")}`;
+}
+
+/**
+ * Launch offer is 50% off the first month. Existing hatchback prices use
+ * whole rupees by dropping the half-rupee remainder: 799 → 399, 999 → 499.
+ * @param {number} regularPrice
+ * @returns {number}
+ */
+function getFirstMonthOfferPrice(regularPrice) {
+  return Math.floor(regularPrice / 2);
+}
+
 function initCarTypePricing() {
   const carTypeInputs = document.querySelectorAll('input[name="carType"]');
   const regularPriceEls = document.querySelectorAll("[data-plan-regular-price]");
+  const firstMonthPriceEls = document.querySelectorAll("[data-plan-first-month-price]");
 
   if (carTypeInputs.length === 0 || regularPriceEls.length === 0) return;
 
@@ -929,8 +946,13 @@ function initCarTypePricing() {
     regularPriceEls.forEach((el) => {
       const basePrice = Number(el.getAttribute("data-plan-regular-price"));
       if (Number.isNaN(basePrice)) return;
-      const finalPrice = basePrice + extra;
-      el.textContent = `\u20B9${finalPrice.toLocaleString("en-IN")}`;
+      el.textContent = formatInrPrice(basePrice + extra);
+    });
+
+    firstMonthPriceEls.forEach((el) => {
+      const basePrice = Number(el.getAttribute("data-plan-first-month-price"));
+      if (Number.isNaN(basePrice)) return;
+      el.textContent = formatInrPrice(getFirstMonthOfferPrice(basePrice + extra));
     });
   }
 

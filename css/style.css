@@ -1107,7 +1107,7 @@ a:hover {
   gap: 0.55rem;
   margin: 2rem auto 0;
   padding: 0.8rem 1.35rem;
-  max-width: 620px;
+  max-width: 760px;
   background-color: var(--bg-surface);
   border: 1px solid var(--border-color);
   border-radius: var(--radius-pill);
@@ -1125,6 +1125,17 @@ a:hover {
 
 .price-transparency-note strong {
   color: var(--text-primary);
+}
+
+.price-transparency-note a {
+  color: var(--accent-primary);
+  font-weight: 500;
+}
+
+.price-transparency-note a:hover,
+.price-transparency-note a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .price-card {
@@ -1915,6 +1926,17 @@ a:hover {
 
 .legal-section li + li {
   margin-top: 0.4rem;
+}
+
+.legal-section a {
+  color: var(--accent-primary);
+  font-weight: 500;
+}
+
+.legal-section a:hover,
+.legal-section a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .legal-contact-box {
